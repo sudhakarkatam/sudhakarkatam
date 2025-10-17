@@ -5,7 +5,10 @@
 ---
 
 ## 🧠 About Me:
-BTech student in Computer Science specilization in IoT interested in building websites and apps. Always exploring new projects and learning along the way!
+BTech student in Computer Science specialization in IoT interested in building websites and apps. Always exploring new projects and learning along the way!
+
+---
+
 ---
 
 ### My Tech Stack
@@ -27,7 +30,6 @@ BTech student in Computer Science specilization in IoT interested in building we
 ![Git](https://img.shields.io/badge/Git-F1502F?style=for-the-badge&logo=git&logoColor=white) 
 ![IoT](https://img.shields.io/badge/IoT-FF6F00?style=for-the-badge&logo=internet-of-things&logoColor=white)
 
-
 ---
 
 ## 📊 GitHub Stats:
@@ -35,11 +37,20 @@ BTech student in Computer Science specilization in IoT interested in building we
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sudhakarkatam&layout=compact&theme=radical)
 
 ---
+<!-- Random Dev Quote -->
+<p align="center">
+  <kbd>
+    <i style="color:#6EE7B7;">“Adding manpower to a late software project makes it later.”</i>
+    <br>
+    <sub style="color:#F472B6;">- Fred Brooks</sub>
+  </kbd>
+</p>
+
 
 ## 🌐 Connect With Me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sudhakar-katam)
 [![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/sudhakarkatam)
-[![Portfolio](https://img.shields.io/badge/Portfolio-grey?style=for-the-badge&logo=google-chrome)](https://your-portfolio-link.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-grey?style=for-the-badge&logo=google-chrome)](https://sudhakarkatam.netlify.app)
 
 ---
 
