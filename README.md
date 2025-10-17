@@ -1,15 +1,11 @@
 # 👋 Hi there, I'm Sudhakar Katam  
 
-💡 Passionate Developer | App & Web Enthusiast | Tech Explorer  
+💡 Passionate Developer | App & Web Enthusiast | Tech Explorer 
 
 ---
 
 ## 🧠 About Me:
-🎓 BTech Student passionate about building useful digital tools and solving real-world problems through technology.  
-💼 Currently working on **Personal Tracker App** — an all-in-one productivity and wellness companion.  
-🚀 Always learning new technologies and improving design + development workflow.  
-🌱 Exploring **React, Android, and AI integration** for smarter applications.  
-
+BTech student in Computer Science specilization in IoT interested in building websites and apps. Always exploring new projects and learning along the way!
 ---
 
 ## 🧰 Tech Stack:
